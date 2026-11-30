@@ -10,7 +10,7 @@
 image:
   repository: ghcr.io/wihrt/discord_against_humanity
   # Defaults to the chart appVersion.
-  tag: "@sha256:9af2e615f21fdbfd3d7fd7a601c569920e0cb7d5e75ab09a511d390d2cec712f"
+  tag: "@sha256:7db8bf7af75c512443490ad4b658133f841bdba0c1617d7c45a89c04d85c9a94"
   # Optional immutable digest (sha256:...), takes precedence over the tag.
   digest: ""
   pullPolicy: IfNotPresent
