@@ -4,7 +4,7 @@ min_version = "2026.10.0"
 
 [tools]
 python = "3.15.3"
-uv = "0.13.13"
+uv = "0.13.17"
 prek = "0.6.1"
 helm = "4.3.3"
 
